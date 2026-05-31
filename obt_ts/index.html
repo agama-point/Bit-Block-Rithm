@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECC251 – skalární násobení</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="build/css/ts26.css" />
+</head>
+<body>
+  <div class="card" id="form">
+    <button class="theme-toggle" id="toggle" aria-label="Přepnout motiv">světlý</button>
+
+    <p class="curve-info" id="curve-info"></p>
+
+    <p class="label">Skalár k</p>
+    <input type="number" id="inp" placeholder="1" min="0" autofocus />
+
+    <div class="divider">k · G</div>
+
+    <p class="label">Výsledný bod</p>
+    <div class="point-row">
+      <span class="coord-label">x</span>
+      <span id="out-x" class="result-value placeholder">—</span>
+    </div>
+    <div class="point-row">
+      <span class="coord-label">y</span>
+      <span id="out-y" class="result-value placeholder">—</span>
+    </div>
+
+    <p class="hint">compiled from <code>ts02double.ts</code> · lib <code>ess251.js</code></p>
+  </div>
+
+  <script src="build/js/ess251.js"></script>
+  <script src="build/js/ts02double.js"></script>
+</body>
+</html>
